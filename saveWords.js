@@ -335,7 +335,7 @@ function showValidationWordRemovalPopup(w) {
 
 	// add heading
 	const heading = document.createElement("h2");
-	heading.id = "popupHeading";
+	heading.id = "popupHeadingRemoveWords";
 	heading.textContent = "Bekräftelse";
 	popup.append(heading);
 
@@ -401,7 +401,7 @@ function showValidationWordRemovalPopup(w) {
 	});
 
 	// accessibility (set dialog name)
-	popup.setAttribute("aria-labelledby", "popupHeading");
+	popup.setAttribute("aria-labelledby", "popupHeadingRemoveWords");
 
 	// accessibility (tab focus possible)
 	popup.setAttribute("tabindex", "-1");
